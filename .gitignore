@@ -1,0 +1,104 @@
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Large Dataset Files - DO NOT COMMIT
+dataset/
+dataset_mri/
+raw_oasis/
+extracted_slices/
+
+# Model Weights - Too Large (add them to releases instead)
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.h5
+*.ckpt
+
+# Environment Variables - SENSITIVE
+.env
+.env.local
+.env.*.local
+config.ini
+secrets.json
+
+# Logs and Temporary Files
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+temp_*
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# CSV and Data Files (if they contain sensitive info)
+*.csv
+
+# Compiled outputs
+results/
+outputs/
+checkpoints/
+
+# System files
+.vscode/settings.json
+*.bak
+*.backup
+
+# Front-end specific
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Streamlit cache
+.streamlit/
