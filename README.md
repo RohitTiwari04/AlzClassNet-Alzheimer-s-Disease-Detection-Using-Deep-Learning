@@ -238,9 +238,7 @@ Users must download datasets separately and configure `.env` for their environme
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Authors
 
-- **Your Name** - Initial work
 
 ## 🙏 Acknowledgments
 
